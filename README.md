@@ -79,6 +79,14 @@ I currently work as a Product Lead Architect on an AI/ML energy platform with th
 
 **[Explore AgentProof — full repository architecture →](https://kingsokafor777-droid.github.io/kingsokafor777-droid/projects/agentproof.html)**
 
+### AgentProof Cloud — local-first IaC security for AI-generated changes
+
+**AgentProof Cloud** is a separate public-alpha CLI that checks Terraform and Kubernetes configuration before merge, with deterministic findings, remediation guidance, and SARIF output. It requires no cloud credentials or hosted service.
+
+> **Current state:** v0.1.0 alpha; CI validated on Python 3.10–3.13 with python-hcl2 7.x and 8.x. Its focused ruleset is not a complete security assessment or a substitute for cloud-provider validation.
+
+**[Try the repository and demo →](https://github.com/kingsokafor777-droid/agentproof-cloud#quick-start)** · **[Rule scope and limitations →](https://github.com/kingsokafor777-droid/agentproof-cloud/blob/main/docs/rules.md)** · **[v0.1.0-alpha release →](https://github.com/kingsokafor777-droid/agentproof-cloud/releases/tag/v0.1.0)**
+
 ### Continuous Control Monitoring — evidence engineering for cloud control posture
 
 **Continuous Control Monitoring** is a completed evidence-first program for AWS/Azure technical-control posture, tamper-evident evidence, supplied-observation assessment, local casework, and audit preparation.
@@ -137,6 +145,7 @@ An end-to-end forecasting system based on public IESO demand and Open-Meteo weat
 building:
   - Basalt: production-grade release controls for a cloud-security posture platform
   - AgentProof: complete ten-repository, local-first security-regression toolkit with protected branches and tagged v0.1.0 source releases
+  - AgentProof Cloud: public alpha, local-first Terraform/Kubernetes security scanner for AI-generated infrastructure changes
   - Continuous Control Monitoring: complete ten-repository AWS/Azure evidence-engineering program with verified source releases
   - Cyrisk: complete ten-repository evidence-governed cyber-risk quantification program with audited v0.1.0 source releases
 learning:
